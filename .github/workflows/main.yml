@@ -96,6 +96,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
+          verify-signature: true
           # Java 17 required for Nessie build, Java 11 required for Flink & Presto
           java-version: |
             11
@@ -210,6 +211,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
+          verify-signature: true
           java-version: 21
 
       - name: Setup Gradle
@@ -247,6 +249,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
+          verify-signature: true
           java-version: 21
 
       - name: Setup Gradle
@@ -284,6 +287,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
+          verify-signature: true
           java-version: 21
 
       - name: Setup Gradle
